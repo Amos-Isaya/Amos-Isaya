@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**Amos-Isaya/Amos-Isaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hi, I'm Isaya Amos!
 
-Here are some ideas to get you started:
+### 💻 Software Development & AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I turn ideas into useful technology.
+
+---
+
+## 🛠️ My Tech Stack
+
+- **Languages:** Python, JavaScript, SQL, HTML, CSS
+- **Development:** React, Node.js, Flask
+- **Tools:** Git, Docker, PostgreSQL, Power Automate
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/isayamgasa/) | [Portfolio](https://amos-isaya.github.io/Portfolio/)
