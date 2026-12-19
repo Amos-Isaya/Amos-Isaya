@@ -1,3 +1,4 @@
+![Amos Mgasa Isaya](profile-banner.svg)
 
 # 👋 Hi, I'm Isaya Amos!
 
