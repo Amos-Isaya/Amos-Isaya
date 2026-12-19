@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Amos Mgasa Isaya — Software Development, AI and Automation</title>
+  <desc id="desc">Dark navy technical banner with a geometric blue software architecture illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#081422"/>
+      <stop offset=".6" stop-color="#10243C"/>
+      <stop offset="1" stop-color="#173B5D"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".8" cy=".5" r=".52">
+      <stop stop-color="#1B77B9" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#13263C" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#B5DCFF" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4CCFF5"/>
+      <stop offset="1" stop-color="#5C8AFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#glow)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="17" fill="none" stroke="#4574A5" stroke-opacity=".45" stroke-width="2"/>
+  <path d="M52 55H100" stroke="#58C7F3" stroke-width="4" stroke-linecap="round"/>
+  <text x="52" y="126" fill="#F6FAFF" font-family="Arial, sans-serif" font-weight="700" font-size="56" letter-spacing="-1.5">Amos Mgasa Isaya</text>
+  <text x="55" y="175" fill="#96D6FF" font-family="Arial,sans-serif" font-size="24">Software Development · AI · Automation</text>
+  <text x="55" y="224" fill="#C2D1E0" font-family="Arial,sans-serif" font-size="22">From ideas to working solutions.</text>
+  <g fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M900 58 1002 111 900 164 798 111Z" fill="#225582" fill-opacity=".65"/>
+    <path d="M798 111V143L900 197 1002 143V111M900 164V197"/>
+    <path d="M798 160 900 213 1002 160M798 181 900 234 1002 181" stroke-opacity=".6"/>
+    <path d="M900 58V35H1070V75M1002 111H1116V187H1066M798 111H729V210H853M900 234V267H1041" stroke-dasharray="5 7"/>
+    <path d="m873 104-18 13 18 13m54-26 18 13-18 13m-21-30-12 34" stroke="#BFF1FF" stroke-width="3.4"/>
+  </g>
+  <g fill="#58C7F3" stroke="#D2F4FF" stroke-width="1">
+    <circle cx="1070" cy="75" r="5"/><circle cx="1066" cy="187" r="5"/><circle cx="729" cy="210" r="5"/><circle cx="1041" cy="267" r="5"/>
+  </g>
+</svg>
