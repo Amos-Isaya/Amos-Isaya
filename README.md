@@ -1,5 +1,5 @@
 
-![Amos Mgasa Isaya](assets/profile-banner.svg)
+![Amos Mgasa Isaya](profile-banner.svg)
 
 <div align="center">
 
