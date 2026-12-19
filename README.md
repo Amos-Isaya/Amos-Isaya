@@ -1,9 +1,9 @@
 
-![Amos Mgasa Isaya](profile-banner.svg)
+# 👋 Hi, I'm Amos Mgasa Isaya!
 
-### 🚀 Software Development & AI
+### 🚀 Software Engineering & AI
 
-I build technology that solves practical problems.
+I turn ideas into working solutions.
 
 ---
 
@@ -13,7 +13,3 @@ I build technology that solves practical problems.
 - **Development:** React, Node.js, Flask, REST APIs
 - **Databases:** PostgreSQL, SQLite
 - **Tools:** Git, Docker, Power Automate, Playwright
-
----
-
-[LinkedIn](https://www.linkedin.com/in/isayamgasa/) | [Portfolio](https://amos-isaya.github.io/Portfolio/)
