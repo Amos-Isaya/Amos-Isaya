@@ -1,19 +1,29 @@
-![Amos Mgasa Isaya](profile-banner.svg)
 
-# 👋 Hi, I'm Isaya Amos!
+![Amos Mgasa Isaya](assets/profile-banner.svg)
 
-### 💻 Software Development & AI
+<div align="center">
 
-I turn ideas into useful technology.
+**Computer Information Systems · Livingstone College '29**
 
----
+[Portfolio](https://amos-isaya.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/isayamgasa/)
 
-## 🛠️ My Tech Stack
+</div>
 
-- **Languages:** Python, JavaScript, SQL, HTML, CSS
-- **Development:** React, Node.js, Flask
-- **Tools:** Git, Docker, PostgreSQL, Power Automate
+## About Me
 
----
+I solve practical problems through software, AI, and automation. Always learning, building, and improving.
 
-[LinkedIn](https://www.linkedin.com/in/isayamgasa/) | [Portfolio](https://amos-isaya.github.io/Portfolio/)
+## Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Languages | Python, JavaScript, SQL, HTML, CSS |
+| Development | React, Node.js, Flask, REST APIs |
+| Databases | PostgreSQL, SQLite |
+| Tools | Git, Docker, Power Automate, Playwright |
+
+## Selected Work
+
+- [**MoneyGuide**](https://github.com/Amos-Isaya/MoneyGuide) — AI-powered financial literacy platform.
+- [**Healthcare Appointment Tracker**](https://github.com/Amos-Isaya/healthcare-appointment-tracker) — Full-stack appointment management application.
+- [**LifeMap AI**](https://github.com/Amos-Isaya/lifemap-ai) — AI-assisted life insurance planning.
